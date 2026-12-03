@@ -7,22 +7,13 @@
             <div class="grid__col grid__col--span-4-of-12">
                 <div class="padded--tight">
                     <h2>Redgate Powerpoint template</h1>
-                    <a href="/assets/brand/powerpoint/redgate-template.pptx?v=3" class="link-image spaced-bottom--tight">
+                    <p>Redgate internal use only</p>
+                    <a href="https://redgate365.sharepoint.com/:p:/r/sites/info-marketingcomms/Shared%20Documents/PowerPoint%20template/Redgate%20new%20slidedeck%20template.pptx?d=w450654d19e184688948bcb6152fd1f37&csf=1&web=1&e=uhIDKm" class="link-image spaced-bottom--tight">
                         <img src="/assets/images/brand/powerpoint/thumbnail.png" alt="">
                     </a>
                 </div>
             </div>
-
-            <div class="grid__col grid__col--span-4-of-12">
-                <div class="padded-top--tight">
-                    <h2>Compliant Database DevOps diagrams</h1>
-                    <a href="/assets/brand/powerpoint/compliant-db-devops-diagrams-oct-2018.pptx" class="link-image spaced-bottom--tight">
-                        <img src="/assets/images/brand/powerpoint/compliant-db-devops-diagrams-oct-2018.png" alt="">
-                    </a>
-                </div>
-            </div>
         </div>
-
     </div>     
 
 {{/layouts/global}}
